@@ -10,3 +10,7 @@ license = "GPL-3.0-or-later"
 
 [tool.setuptools.packages.find]
 where = ["."]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/kanslokartan.svg", "data/icons/se.danielnylander.kanslokartan.svg"]
+"share/applications" = ["data/kanslokartan.desktop", "data/se.danielnylander.kanslokartan.desktop"]
