@@ -1,0 +1,12 @@
+{
+  "name": "kanslokartan",
+  "version": "0.1.8",
+  "module": "kanslokartan",
+  "python_path": ".",
+  "entry": "kanslokartan.main:main",
+  "icon": "se.danielnylander.kanslokartan",
+  "description": "Emotion recognition and journal for autism and ADHD",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
